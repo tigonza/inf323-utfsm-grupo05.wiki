@@ -18,5 +18,11 @@ se cierra **parted**, se formatea la partición nueva y se le da un nombre:
     # mkfs.ext4 /dev/sdb1
     # e2label /dev/sdb1 /nuevodisco
 
-### b) 
+### b) Montado en /srv y mantenerse montado posterior al renicio.
+hacer un listado con **blkid** para obtener los UUID y luego modificar el archivo **fstab** en etc
+
+    # blkid -o list
+    # vi etc/fstab 
+
+Pegar la UUID en la primera columna,luego donde se va a montar en la segunda columna, la tercera columna es para el sistema de archivos (ext4) y la cuarta se debe dejar como **defaults** si se quiere que el disco se mantenga montado al iniciar.
 
