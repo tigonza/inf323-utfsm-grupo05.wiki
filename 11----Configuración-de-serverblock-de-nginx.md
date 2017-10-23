@@ -32,9 +32,8 @@ También se deben modificar los archivos **etc/php.ini** y **etc/php-fpm.d/www.c
 * **etc/php.ini:** se debe dejar cgi.fix_pathinfo = 0
 * **etc/php-fpm.d/www.conf:** se debe configurar el listen, usuario, grupo, listen owner y listen group.
 
-`nhjbjh`
 
-    listen = 127.0.0.1:9091 
+    `listen = 127.0.0.1:9091` 
     listen.owner = nobody
     listen.group = nobody
     user = grupo05 ;nginx
