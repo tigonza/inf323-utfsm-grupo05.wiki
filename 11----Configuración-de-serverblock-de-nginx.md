@@ -31,7 +31,7 @@ También se deben modificar los archivos **etc/php.ini** y **etc/php-fpm.d/www.c
 
 **etc/php.ini:** se debe dejar `cgi.fix_pathinfo = 0`
 
-**etc/php-fpm.d/www.conf:** se debe configurar el listen, usuario, grupo, listen owner y listen group.
+**etc/php-fpm.d/www.conf:** se debe configurar el listen, usuario, grupo y listen allowed clients.
 
 
     listen = 127.0.0.1:9091
