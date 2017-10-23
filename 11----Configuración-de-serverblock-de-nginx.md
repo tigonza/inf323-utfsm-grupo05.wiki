@@ -1,1 +1,1 @@
-Posterior a la instalación de php-fpm se debe editar el archivo de configuración del serverblock en **etc/nginx/sites-available/grupo05.mosorio.me.conf**  
+Posterior a la instalación de php-fpm se debe editar el archivo de configuración del serverblock en **etc/nginx/sites-available/grupo05.mosorio.me.conf**   aqui se debe agregar el nuevo documentroot
