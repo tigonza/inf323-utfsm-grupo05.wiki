@@ -29,7 +29,8 @@ Posterior a la instalación de php-fpm se debe editar el archivo de configuraci�
 
 También se deben modificar los archivos **etc/php.ini** y **etc/php-fpm.d/www.conf**.
 
-**etc/php.ini:** se debe dejar cgi.fix_pathinfo = 0
+**etc/php.ini:** se debe dejar `cgi.fix_pathinfo = 0`
+
 **etc/php-fpm.d/www.conf:** se debe configurar el listen, usuario, grupo, listen owner y listen group.
 
 
