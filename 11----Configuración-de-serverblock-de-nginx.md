@@ -1,4 +1,4 @@
-Posterior a la instalación de php-fpm se debe editar el archivo de configuración del serverblock en **etc/nginx/sites-available/grupo05.mosorio.me.conf**   aquí se debe agregar el nuevo documentroot para opencart el cual es **/srv/www/opencart** además de incluir el siguiente codigo:
+Posterior a la instalación de php-fpm se debe editar el archivo de configuración del serverblock en **etc/nginx/sites-available/grupo05.mosorio.me.conf**   aquí se debe agregar el nuevo document_root para opencart el cual es **/srv/www/opencart**, agregar **index.php** al index y las lineas de **fastcgi**  resultando el siguiente archivo de configuración para el serverblock:
 
     server{
       listen 80;
