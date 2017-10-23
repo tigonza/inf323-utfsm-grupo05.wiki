@@ -34,7 +34,7 @@ También se deben modificar los archivos **etc/php.ini** y **etc/php-fpm.d/www.c
 
 
     `listen = 127.0.0.1:9091` 
-    listen.owner = nobody
-    listen.group = nobody
+    `listen.owner = nobody
+    listen.group = nobody`
     user = grupo05 ;nginx
     group = grupo05 ;nginx
